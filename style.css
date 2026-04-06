@@ -75,6 +75,12 @@ body
 {
     font-size: 2rem;
     font-weight: 950;
+    cursor: pointer;
+}
+
+.card__title:active
+{
+    color: var(--Yellow);
 }
 
 .card__description
